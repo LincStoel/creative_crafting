@@ -1,12 +1,12 @@
 package com.lincstoel.creativecrafting.rolling;
 
+import com.lincstoel.creativecrafting.CreativeCraftingConfig;
+import com.lincstoel.creativecrafting.pressing.PressingRecipes;
 import com.simibubi.create.AllBlocks;
-import com.simibubi.create.AllRecipeTypes;
 import com.simibubi.create.AllSoundEvents;
 import com.simibubi.create.content.kinetics.belt.BeltBlock;
 import com.simibubi.create.content.kinetics.belt.BeltBlockEntity;
 import com.simibubi.create.content.kinetics.belt.BeltBlockEntity.CasingType;
-import com.simibubi.create.content.kinetics.belt.BeltHelper;
 import com.simibubi.create.content.kinetics.belt.BeltSlope;
 import com.simibubi.create.content.kinetics.belt.behaviour.BeltProcessingBehaviour;
 import com.simibubi.create.content.kinetics.belt.behaviour.TransportedItemStackHandlerBehaviour;
@@ -16,9 +16,7 @@ import com.simibubi.create.content.kinetics.crusher.CrushingWheelBlock;
 import com.simibubi.create.content.kinetics.crusher.CrushingWheelBlockEntity;
 import com.simibubi.create.content.kinetics.press.PressingBehaviour;
 import com.simibubi.create.content.kinetics.press.PressingRecipe;
-import com.simibubi.create.content.processing.sequenced.SequencedAssemblyRecipe;
 import com.simibubi.create.foundation.blockEntity.behaviour.BlockEntityBehaviour;
-import com.simibubi.create.foundation.recipe.RecipeApplier;
 import com.simibubi.create.infrastructure.config.AllConfigs;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -30,7 +28,6 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.Mth;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.RecipeHolder;
-import net.minecraft.world.item.crafting.SingleRecipeInput;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.Vec3;
@@ -73,10 +70,11 @@ public final class RollingWheelBehaviour extends BeltProcessingBehaviour {
         whileItemHeld(this::onItemHeld);
     }
 
-    /** The behaviour of the crushing wheel right on top of a belt, if there is one. */
+    /** The behaviour of the crushing wheel right on top of a belt, if there is one. None if rolling is off. */
     @Nullable
     public static RollingWheelBehaviour above(BlockGetter level, BlockPos beltPos) {
-        return BlockEntityBehaviour.get(level, beltPos.above(), TYPE) instanceof RollingWheelBehaviour wheel
+        return CreativeCraftingConfig.ROLLING.isEnabled()
+                && BlockEntityBehaviour.get(level, beltPos.above(), TYPE) instanceof RollingWheelBehaviour wheel
                 ? wheel : null;
     }
 
@@ -112,7 +110,8 @@ public final class RollingWheelBehaviour extends BeltProcessingBehaviour {
 
     private void updateBeltCover() {
         BeltBlockEntity belt = beltBelow();
-        if (belt == null || !isLinedUpWith(belt)
+        if (!CreativeCraftingConfig.ROLLING.isEnabled() || !CreativeCraftingConfig.ENCASE_BELT.get()
+                || belt == null || !isLinedUpWith(belt)
                 || belt.getBlockState().getValue(BeltBlock.SLOPE) != BeltSlope.HORIZONTAL) {
             uncoverBelt();
             return;
@@ -181,23 +180,19 @@ public final class RollingWheelBehaviour extends BeltProcessingBehaviour {
         return ProcessingResult.HOLD;
     }
 
+    private Optional<RecipeHolder<PressingRecipe>> findRecipe(ItemStack stack) {
+        return CreativeCraftingConfig.ROLLING.allows(stack.getItemHolder())
+                ? PressingRecipes.find(stack, getWorld()) : Optional.empty();
+    }
+
     private void press(TransportedItemStack item, TransportedItemStackHandlerBehaviour handler, PressingRecipe recipe) {
         Level level = getWorld();
         boolean wholeStack = item.stack.getCount() == 1 || AllConfigs.server().recipes.bulkPressing.get();
         ItemStack pressed = wholeStack ? item.stack.copy() : item.stack.copyWithCount(1);
-        item.clearFanProcessingData();
 
         // Outputs stay under the wheel until the cycle ends.
-        List<TransportedItemStack> outputs = RecipeApplier.applyRecipeOn(level, pressed, recipe, true)
-                .stream()
-                .map(stack -> {
-                    TransportedItemStack output = item.copy();
-                    output.stack = stack;
-                    output.locked = true;
-                    output.angle = BeltHelper.isItemUpright(stack) ? 180 : level.random.nextInt(360);
-                    return output;
-                })
-                .toList();
+        List<TransportedItemStack> outputs = PressingRecipes.applyTo(item, pressed, recipe, level);
+        outputs.forEach(output -> output.locked = true);
 
         if (wholeStack) {
             handler.handleProcessingOnItem(item, TransportedResult.convertTo(outputs));
@@ -231,13 +226,6 @@ public final class RollingWheelBehaviour extends BeltProcessingBehaviour {
                 return true;
         }
         return false;
-    }
-
-    /** The recipe a mechanical press would use, including pressing steps of sequenced assemblies. */
-    private Optional<RecipeHolder<PressingRecipe>> findRecipe(ItemStack stack) {
-        Optional<RecipeHolder<PressingRecipe>> assembly = SequencedAssemblyRecipe.getRecipe(getWorld(), stack,
-                AllRecipeTypes.PRESSING.getType(), PressingRecipe.class);
-        return assembly.isPresent() ? assembly : AllRecipeTypes.PRESSING.find(new SingleRecipeInput(stack), getWorld());
     }
 
     private void playEffects(Level level, ItemStack pressed) {

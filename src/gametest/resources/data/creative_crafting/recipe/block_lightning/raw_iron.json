@@ -1,0 +1,10 @@
+{
+  "type": "creative_crafting:block_lightning",
+  "block": "minecraft:iron_ore",
+  "results": [
+    {
+      "id": "minecraft:raw_iron",
+      "count": 3
+    }
+  ]
+}

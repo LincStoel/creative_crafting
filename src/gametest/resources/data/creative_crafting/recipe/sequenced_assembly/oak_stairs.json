@@ -1,0 +1,33 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "minecraft:bedrock"
+  },
+  "loops": 2,
+  "results": [
+    {
+      "id": "minecraft:oak_stairs"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "creative_crafting:incomplete_item"
+        },
+        {
+          "item": "minecraft:oak_stairs"
+        }
+      ],
+      "results": [
+        {
+          "id": "creative_crafting:incomplete_item"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "creative_crafting:incomplete_item"
+  }
+}

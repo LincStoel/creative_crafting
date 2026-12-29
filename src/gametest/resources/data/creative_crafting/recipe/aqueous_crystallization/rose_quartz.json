@@ -1,0 +1,25 @@
+{
+  "type": "creative_crafting:aqueous_crystallization",
+  "fluid": "minecraft:water",
+  "ingredients": [
+    {
+      "tag": "c:gems/quartz"
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "minecraft:redstone"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:rose_quartz",
+      "count": 2
+    }
+  ],
+  "processing_time": 60
+}

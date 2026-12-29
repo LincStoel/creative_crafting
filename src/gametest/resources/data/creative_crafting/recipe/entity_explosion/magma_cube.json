@@ -1,0 +1,5 @@
+{
+  "type": "creative_crafting:entity_explosion",
+  "entity": "minecraft:slime",
+  "result_entity": "minecraft:magma_cube"
+}

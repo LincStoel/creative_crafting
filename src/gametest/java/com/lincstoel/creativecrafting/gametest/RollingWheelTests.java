@@ -1,6 +1,7 @@
 package com.lincstoel.creativecrafting.gametest;
 
 import com.lincstoel.creativecrafting.CreativeCrafting;
+import com.lincstoel.creativecrafting.CreativeCraftingConfig;
 import com.simibubi.create.AllBlocks;
 import com.simibubi.create.AllDataComponents;
 import com.simibubi.create.AllItems;
@@ -41,6 +42,9 @@ import java.util.List;
 public final class RollingWheelTests {
     private static final String EMPTY = "empty";
     private static final String BULK_BATCH = "bulkPressing";
+    private static final String BLACKLIST_BATCH = "rollingBlacklist";
+    private static final String OFF_BATCH = "rollingOff";
+    private static final String BARE_BATCH = "rollingWithoutCasing";
     private static final int TIMEOUT = 800;
     /** When items are put on belts, by when the motors have reached their speeds. */
     private static final int START = 30;
@@ -151,6 +155,32 @@ public final class RollingWheelTests {
         run(helper, 32, new ItemStack(Items.IRON_INGOT, 64), List.of(AllItems.IRON_SHEET.asStack(64)));
     }
 
+    @GameTest(template = EMPTY, timeoutTicks = TIMEOUT, batch = BLACKLIST_BATCH)
+    public static void leavesBlacklistedItemsAlone(GameTestHelper helper) {
+        wheel(helper, WHEEL, Axis.Z, -32);
+        runUnchanged(helper, new ItemStack(Items.IRON_INGOT, 16));
+    }
+
+    @GameTest(template = EMPTY, timeoutTicks = TIMEOUT, batch = BLACKLIST_BATCH)
+    public static void stillPressesItemsThatAreNotBlacklisted(GameTestHelper helper) {
+        wheel(helper, WHEEL, Axis.Z, -32);
+        run(helper, 32, new ItemStack(Items.GOLD_INGOT), List.of(AllItems.GOLDEN_SHEET.asStack()));
+    }
+
+    @GameTest(template = EMPTY, timeoutTicks = TIMEOUT, batch = BARE_BATCH)
+    public static void pressesWithoutCasing(GameTestHelper helper) {
+        wheel(helper, WHEEL, Axis.Z, -32);
+        helper.runAfterDelay(START, () -> assertBelt(helper, 0, CasingType.NONE, false));
+        run(helper, 32, new ItemStack(Items.IRON_INGOT), sheets(1));
+    }
+
+    @GameTest(template = EMPTY, timeoutTicks = TIMEOUT, batch = OFF_BATCH)
+    public static void doesNothingWhileOff(GameTestHelper helper) {
+        wheel(helper, WHEEL, Axis.Z, -32);
+        helper.runAfterDelay(START, () -> assertBelt(helper, 0, CasingType.NONE, false));
+        runUnchanged(helper, new ItemStack(Items.IRON_INGOT, 16));
+    }
+
     /** The cover comes with the wheel, and leaves the belt bare again. */
     @GameTest(template = EMPTY, timeoutTicks = TIMEOUT)
     public static void coversBareBelt(GameTestHelper helper) {
@@ -245,6 +275,36 @@ public final class RollingWheelTests {
     @AfterBatch(batch = BULK_BATCH)
     public static void disableBulkPressing(ServerLevel level) {
         AllConfigs.server().recipes.bulkPressing.set(false);
+    }
+
+    @BeforeBatch(batch = BLACKLIST_BATCH)
+    public static void blacklistIron(ServerLevel level) {
+        CreativeCraftingConfig.ROLLING.inputs().list.set(List.of("minecraft:iron_ingot"));
+    }
+
+    @AfterBatch(batch = BLACKLIST_BATCH)
+    public static void clearBlacklist(ServerLevel level) {
+        CreativeCraftingConfig.ROLLING.inputs().list.set(List.of());
+    }
+
+    @BeforeBatch(batch = BARE_BATCH)
+    public static void turnOffCasing(ServerLevel level) {
+        CreativeCraftingConfig.ENCASE_BELT.set(false);
+    }
+
+    @AfterBatch(batch = BARE_BATCH)
+    public static void turnOnCasing(ServerLevel level) {
+        CreativeCraftingConfig.ENCASE_BELT.set(true);
+    }
+
+    @BeforeBatch(batch = OFF_BATCH)
+    public static void turnOff(ServerLevel level) {
+        CreativeCraftingConfig.ROLLING.enabled().set(false);
+    }
+
+    @AfterBatch(batch = OFF_BATCH)
+    public static void turnOn(ServerLevel level) {
+        CreativeCraftingConfig.ROLLING.enabled().set(true);
     }
 
     private static List<ItemStack> sheets(int count) {

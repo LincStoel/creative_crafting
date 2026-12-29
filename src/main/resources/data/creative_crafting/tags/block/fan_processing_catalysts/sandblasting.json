@@ -1,0 +1,6 @@
+{
+  "values": [
+    "#minecraft:sand",
+    { "id": "#c:sands", "required": false }
+  ]
+}

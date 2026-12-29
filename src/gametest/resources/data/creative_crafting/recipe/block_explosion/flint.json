@@ -1,0 +1,14 @@
+{
+  "type": "creative_crafting:block_explosion",
+  "block": "minecraft:cobblestone",
+  "results": [
+    {
+      "id": "minecraft:flint",
+      "count": 3
+    },
+    {
+      "id": "minecraft:iron_nugget"
+    }
+  ],
+  "source": "minecraft:tnt"
+}

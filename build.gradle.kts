@@ -79,6 +79,10 @@ repositories {
         forRepository { maven("https://api.modrinth.com/maven") { name = "Modrinth" } }
         filter { includeGroup("maven.modrinth") }
     }
+    exclusiveContent {
+        forRepository { maven("https://maven.blamejared.com") { name = "JEI" } }
+        filter { includeGroup("mezz.jei"); includeGroup("net.mezzdev.config") }
+    }
 }
 
 // Create, whose jar bundles the libraries its classes refer to (loaded from there at runtime).
@@ -89,6 +93,19 @@ dependencies {
     implementation("maven.modrinth:create:${property("create_version")}") { isTransitive = false }
     compileOnly(files(createMod.files.map { jar -> zipTree(jar).matching { include("META-INF/jarjar/*.jar") } }))
 
+    // Optional for players, but always there in dev runs.
+    val jei = "mezz.jei:jei-${property("minecraft_version")}-neoforge"
+    compileOnly("$jei-api:${property("jei_version")}")
+    runtimeOnly("$jei:${property("jei_version")}") { isTransitive = false }
+    runtimeOnly("net.mezzdev.config:mezz_config-${property("minecraft_version")}-neoforge:${property("mezz_config_version")}") {
+        isTransitive = false
+    }
+    compileOnly("maven.modrinth:kubejs:${property("kubejs_version")}") { isTransitive = false }
+    compileOnly("maven.modrinth:rhino:${property("rhino_version")}") { isTransitive = false }
+    runtimeOnly("maven.modrinth:kubejs:${property("kubejs_version")}") { isTransitive = false }
+    runtimeOnly("maven.modrinth:kubejs-create:${property("kubejs_create_version")}") { isTransitive = false }
+    runtimeOnly("maven.modrinth:rhino:${property("rhino_version")}") { isTransitive = false }
+
     testImplementation(platform("org.junit:junit-bom:6.0.0"))
     testImplementation("org.junit.jupiter:junit-jupiter")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
@@ -98,6 +115,16 @@ tasks.test {
     useJUnitPlatform()
 }
 
+// The scripts that KubeJsTests checks.
+val copyGametestScripts by tasks.registering(Sync::class) {
+    from("src/gametest/kubejs/server_scripts")
+    into("run-gametest/kubejs/server_scripts")
+}
+
+tasks.named("runGameTestServer") {
+    dependsOn(copyGametestScripts)
+}
+
 val modMetadataProperties = listOf(
     "minecraft_version",
     "minecraft_version_range",
@@ -105,6 +132,7 @@ val modMetadataProperties = listOf(
     "neo_version_range",
     "loader_version_range",
     "create_version_range",
+    "kubejs_create_version_range",
     "mod_id",
     "mod_name",
     "mod_license",

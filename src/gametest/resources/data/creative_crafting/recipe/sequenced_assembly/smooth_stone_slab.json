@@ -1,0 +1,33 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "minecraft:bedrock"
+  },
+  "loops": 2,
+  "results": [
+    {
+      "id": "minecraft:smooth_stone_slab"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "creative_crafting:incomplete_item"
+        },
+        {
+          "item": "minecraft:smooth_stone_slab"
+        }
+      ],
+      "results": [
+        {
+          "id": "creative_crafting:incomplete_item"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "creative_crafting:incomplete_item"
+  }
+}

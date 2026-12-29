@@ -1,0 +1,25 @@
+{
+  "parent": "creative_crafting:base/processing",
+  "keys": [
+    {
+      "name": "fluid",
+      "role": "other",
+      "type": {
+        "type": "either",
+        "left": "string",
+        "right": {
+          "type": "list",
+          "component": "string"
+        }
+      }
+    },
+    {
+      "name": "processing_time",
+      "type": "ticks",
+      "default_optional": true
+    }
+  ],
+  "merge": {
+    "keys": true
+  }
+}

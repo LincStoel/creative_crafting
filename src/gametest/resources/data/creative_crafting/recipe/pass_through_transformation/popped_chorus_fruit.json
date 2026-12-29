@@ -1,0 +1,6 @@
+{
+  "type": "creative_crafting:pass_through_transformation",
+  "block": "minecraft:end_gateway",
+  "ingredients": [{ "item": "minecraft:chorus_fruit" }],
+  "results": [{ "id": "minecraft:popped_chorus_fruit" }]
+}

@@ -1,0 +1,5 @@
+{
+  "type": "creative_crafting:block_lightning",
+  "block": ["minecraft:barrel", "minecraft:lectern"],
+  "result_block": "minecraft:smooth_stone"
+}

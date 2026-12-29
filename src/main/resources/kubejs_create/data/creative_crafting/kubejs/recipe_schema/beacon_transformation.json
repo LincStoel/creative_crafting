@@ -1,0 +1,13 @@
+{
+  "parent": "creative_crafting:base/processing",
+  "keys": [
+    {
+      "name": "levitate",
+      "type": "boolean",
+      "optional": true
+    }
+  ],
+  "merge": {
+    "keys": true
+  }
+}

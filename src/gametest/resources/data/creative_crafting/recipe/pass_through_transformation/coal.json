@@ -1,0 +1,7 @@
+{
+  "type": "creative_crafting:pass_through_transformation",
+  "block": ["minecraft:fern", "minecraft:cobweb"],
+  "ingredients": [{ "item": "minecraft:charcoal" }],
+  "results": [{ "id": "minecraft:coal" }],
+  "levitate": false
+}

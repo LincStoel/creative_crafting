@@ -1,0 +1,8 @@
+{
+  "type": "creative_crafting:entity_lightning",
+  "entity": [
+    "minecraft:zombie",
+    "minecraft:husk"
+  ],
+  "result_entity": "minecraft:stray"
+}

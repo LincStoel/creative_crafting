@@ -1,0 +1,5 @@
+{
+  "type": "creative_crafting:sandblasting",
+  "ingredients": [{ "item": "minecraft:tuff" }],
+  "results": [{ "id": "minecraft:polished_tuff" }]
+}

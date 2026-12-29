@@ -1,0 +1,16 @@
+{
+  "type": "creative_crafting:solar_transformation",
+  "ingredients": [
+    {
+      "item": "minecraft:dandelion"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:orange_dye"
+    }
+  ],
+  "processing_time": 40,
+  "min_time": 12000,
+  "max_time": 1
+}

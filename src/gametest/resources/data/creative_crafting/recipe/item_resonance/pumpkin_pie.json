@@ -1,0 +1,15 @@
+{
+  "type": "creative_crafting:item_resonance",
+  "ingredients": [
+    {
+      "item": "minecraft:bread"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:pumpkin_pie"
+    }
+  ],
+  "source": "minecraft:note_block",
+  "note": 12
+}

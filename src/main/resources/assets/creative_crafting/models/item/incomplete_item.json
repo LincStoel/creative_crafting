@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "creative_crafting:item/incomplete_item",
+    "layer1": "creative_crafting:item/incomplete_item_gears"
+  }
+}

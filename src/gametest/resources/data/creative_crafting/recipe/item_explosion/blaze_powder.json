@@ -1,0 +1,17 @@
+{
+  "type": "creative_crafting:item_explosion",
+  "ingredients": [
+    {
+      "item": "minecraft:gunpowder"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:blaze_powder"
+    }
+  ],
+  "source": [
+    "minecraft:creeper",
+    "minecraft:ghast"
+  ]
+}

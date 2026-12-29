@@ -1,0 +1,13 @@
+{
+  "type": "creative_crafting:entity_pass_through_transformation",
+  "entity": "#minecraft:arthropod",
+  "results": [
+    {
+      "id": "minecraft:string"
+    }
+  ],
+  "block": [
+    "minecraft:cobweb",
+    "minecraft:fern"
+  ]
+}

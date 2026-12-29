@@ -1,0 +1,6 @@
+{
+  "type": "creative_crafting:pass_through_transformation",
+  "block": "minecraft:nether_portal",
+  "ingredients": [{ "item": "minecraft:quartz" }],
+  "results": [{ "id": "minecraft:amethyst_shard" }]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "creative_crafting:anvil_pressing",
+  "falling_block": "#minecraft:sand",
+  "ingredients": [
+    {
+      "item": "minecraft:wheat"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:bread"
+    }
+  ],
+  "height": 4
+}

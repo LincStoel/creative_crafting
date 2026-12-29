@@ -1,0 +1,5 @@
+{
+  "type": "creative_crafting:sandblasting",
+  "ingredients": [{ "item": "minecraft:sandstone" }],
+  "results": [{ "id": "minecraft:smooth_sandstone" }]
+}

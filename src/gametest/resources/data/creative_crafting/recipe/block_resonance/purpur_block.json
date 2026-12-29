@@ -1,0 +1,6 @@
+{
+  "type": "creative_crafting:block_resonance",
+  "block": "#minecraft:shulker_boxes",
+  "result_block": "minecraft:purpur_block",
+  "source": "minecraft:bell"
+}

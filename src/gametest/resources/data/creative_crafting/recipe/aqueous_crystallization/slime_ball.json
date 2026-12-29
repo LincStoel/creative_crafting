@@ -1,0 +1,21 @@
+{
+  "type": "creative_crafting:aqueous_crystallization",
+  "fluid": [
+    "create:honey",
+    "minecraft:water"
+  ],
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:water_bucket"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:slime_ball"
+    }
+  ],
+  "processing_time": 60
+}

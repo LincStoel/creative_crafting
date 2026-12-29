@@ -1,0 +1,30 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "minecraft:clay_ball"
+  },
+  "loops": 2,
+  "results": [
+    {
+      "id": "minecraft:brick"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "creative_crafting:sandblasting",
+      "ingredients": [
+        {
+          "item": "creative_crafting:incomplete_item"
+        }
+      ],
+      "results": [
+        {
+          "id": "creative_crafting:incomplete_item"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "creative_crafting:incomplete_item"
+  }
+}

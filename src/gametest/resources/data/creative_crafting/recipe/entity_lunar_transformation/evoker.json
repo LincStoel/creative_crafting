@@ -1,0 +1,7 @@
+{
+  "type": "creative_crafting:entity_lunar_transformation",
+  "entity": "minecraft:villager",
+  "result_entity": "minecraft:evoker",
+  "phase": "full_moon",
+  "processing_time": 40
+}

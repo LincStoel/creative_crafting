@@ -1,0 +1,10 @@
+{
+  "type": "creative_crafting:entity_lightning",
+  "entity": "minecraft:creeper",
+  "results": [
+    {
+      "id": "minecraft:gunpowder",
+      "count": 5
+    }
+  ]
+}

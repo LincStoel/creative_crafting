@@ -1,0 +1,6 @@
+{
+  "type": "creative_crafting:spraying",
+  "fluid": ["create:honey", "create:chocolate"],
+  "ingredients": [{ "item": "minecraft:bamboo" }],
+  "results": [{ "id": "minecraft:paper", "count": 2, "chance": 0.5 }]
+}

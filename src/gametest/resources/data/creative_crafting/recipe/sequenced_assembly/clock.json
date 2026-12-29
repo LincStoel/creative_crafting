@@ -1,0 +1,46 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "minecraft:smooth_stone"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "minecraft:clock"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "creative_crafting:incomplete_item"
+        },
+        {
+          "item": "minecraft:gold_ingot"
+        }
+      ],
+      "results": [
+        {
+          "id": "creative_crafting:incomplete_item"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "creative_crafting:incomplete_item"
+        }
+      ],
+      "results": [
+        {
+          "id": "creative_crafting:incomplete_item"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "creative_crafting:incomplete_item"
+  }
+}

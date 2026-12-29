@@ -1,0 +1,25 @@
+{
+  "parent": "creative_crafting:base/processing",
+  "keys": [
+    {
+      "name": "block",
+      "role": "other",
+      "type": {
+        "type": "either",
+        "left": "string",
+        "right": {
+          "type": "list",
+          "component": "string"
+        }
+      }
+    },
+    {
+      "name": "levitate",
+      "type": "boolean",
+      "optional": true
+    }
+  ],
+  "merge": {
+    "keys": true
+  }
+}

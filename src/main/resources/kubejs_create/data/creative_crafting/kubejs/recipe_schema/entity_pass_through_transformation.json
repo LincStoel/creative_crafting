@@ -1,0 +1,110 @@
+{
+  "keys": [
+    {
+      "name": "entity",
+      "role": "input",
+      "type": {
+        "type": "either",
+        "left": "string",
+        "right": {
+          "type": "list",
+          "component": "string"
+        }
+      }
+    },
+    {
+      "name": "block",
+      "role": "other",
+      "type": {
+        "type": "either",
+        "left": "string",
+        "right": {
+          "type": "list",
+          "component": "string"
+        }
+      }
+    },
+    {
+      "name": "result_entity",
+      "role": "output",
+      "type": "string",
+      "default_optional": true
+    },
+    {
+      "name": "results",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "create:processing_output",
+        "max": 9
+      },
+      "default_optional": true
+    },
+    {
+      "name": "dimension",
+      "type": {
+        "type": "either",
+        "left": "string",
+        "right": {
+          "type": "list",
+          "component": "string"
+        }
+      },
+      "default_optional": true,
+      "excluded": true
+    },
+    {
+      "name": "biome",
+      "type": {
+        "type": "either",
+        "left": "string",
+        "right": {
+          "type": "list",
+          "component": "string"
+        }
+      },
+      "default_optional": true,
+      "excluded": true
+    },
+    {
+      "name": "min_y",
+      "type": "int",
+      "default_optional": true,
+      "excluded": true
+    },
+    {
+      "name": "max_y",
+      "type": "int",
+      "default_optional": true,
+      "excluded": true
+    },
+    {
+      "name": "weather",
+      "type": {
+        "type": "either",
+        "left": "string",
+        "right": {
+          "type": "list",
+          "component": "string"
+        }
+      },
+      "default_optional": true,
+      "excluded": true
+    }
+  ],
+  "constructors": [
+    {
+      "keys": [
+        "result_entity",
+        "entity",
+        "block"
+      ]
+    },
+    {
+      "keys": [
+        "entity",
+        "block"
+      ]
+    }
+  ]
+}

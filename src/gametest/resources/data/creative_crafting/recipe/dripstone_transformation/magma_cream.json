@@ -1,0 +1,14 @@
+{
+  "type": "creative_crafting:dripstone_transformation",
+  "ingredients": [
+    {
+      "item": "minecraft:flint"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:magma_cream"
+    }
+  ],
+  "fluid": "minecraft:lava"
+}

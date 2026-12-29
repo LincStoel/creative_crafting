@@ -1,0 +1,13 @@
+{
+  "type": "creative_crafting:item_resonance",
+  "ingredients": [
+    {
+      "item": "minecraft:bread"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:cookie"
+    }
+  ]
+}

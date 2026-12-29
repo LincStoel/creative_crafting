@@ -1,0 +1,6 @@
+{
+  "type": "creative_crafting:entity_resonance",
+  "entity": "minecraft:chicken",
+  "result_entity": "minecraft:parrot",
+  "note": 5
+}

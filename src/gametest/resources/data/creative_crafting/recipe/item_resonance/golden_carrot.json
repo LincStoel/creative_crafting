@@ -1,0 +1,20 @@
+{
+  "type": "creative_crafting:item_resonance",
+  "ingredients": [
+    {
+      "item": "minecraft:bread"
+    },
+    {
+      "item": "minecraft:gold_nugget"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:golden_carrot"
+    }
+  ],
+  "source": [
+    "minecraft:bell",
+    "create:peculiar_bell"
+  ]
+}

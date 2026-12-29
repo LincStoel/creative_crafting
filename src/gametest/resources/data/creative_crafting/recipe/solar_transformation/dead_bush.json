@@ -1,0 +1,14 @@
+{
+  "type": "creative_crafting:solar_transformation",
+  "ingredients": [
+    {
+      "item": "minecraft:oak_sapling"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:dead_bush"
+    }
+  ],
+  "processing_time": 60
+}

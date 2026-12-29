@@ -1,0 +1,16 @@
+{
+  "type": "creative_crafting:block_lunar_transformation",
+  "block": [
+    "minecraft:polished_diorite"
+  ],
+  "results": [
+    {
+      "id": "minecraft:sugar"
+    }
+  ],
+  "phase": [
+    "full_moon",
+    "new_moon"
+  ],
+  "processing_time": 5
+}

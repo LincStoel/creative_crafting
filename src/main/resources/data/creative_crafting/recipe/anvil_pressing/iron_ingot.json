@@ -1,0 +1,13 @@
+{
+  "type": "creative_crafting:anvil_pressing",
+  "ingredients": [
+    {
+      "tag": "c:ingots/iron"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:iron_sheet"
+    }
+  ]
+}

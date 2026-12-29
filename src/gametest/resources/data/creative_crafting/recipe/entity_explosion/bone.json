@@ -1,0 +1,14 @@
+{
+  "type": "creative_crafting:entity_explosion",
+  "entity": [
+    "minecraft:skeleton",
+    "minecraft:donkey"
+  ],
+  "results": [
+    {
+      "id": "minecraft:bone",
+      "count": 3
+    }
+  ],
+  "source": "minecraft:tnt"
+}

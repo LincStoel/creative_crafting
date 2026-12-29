@@ -1,0 +1,5 @@
+{
+  "type": "creative_crafting:void_transformation",
+  "ingredients": [{ "item": "minecraft:gold_block" }],
+  "results": [{ "id": "minecraft:glowstone" }]
+}

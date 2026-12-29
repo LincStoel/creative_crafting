@@ -1,0 +1,18 @@
+{
+  "type": "creative_crafting:aqueous_crystallization",
+  "fluid": "minecraft:lava",
+  "ingredients": [
+    {
+      "item": "minecraft:lapis_lazuli"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:emerald"
+    }
+  ],
+  "processing_time": 60
+}

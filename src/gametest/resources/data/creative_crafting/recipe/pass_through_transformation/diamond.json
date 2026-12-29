@@ -1,0 +1,6 @@
+{
+  "type": "creative_crafting:pass_through_transformation",
+  "block": "#minecraft:small_flowers",
+  "ingredients": [{ "item": "minecraft:charcoal" }],
+  "results": [{ "id": "minecraft:diamond" }]
+}

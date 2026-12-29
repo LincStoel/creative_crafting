@@ -1,0 +1,112 @@
+{
+  "keys": [
+    {
+      "name": "block",
+      "role": "input",
+      "type": {
+        "type": "either",
+        "left": "string",
+        "right": {
+          "type": "list",
+          "component": "string"
+        }
+      }
+    },
+    {
+      "name": "result_block",
+      "role": "output",
+      "type": "string",
+      "default_optional": true
+    },
+    {
+      "name": "results",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "create:processing_output",
+        "max": 9
+      },
+      "default_optional": true
+    },
+    {
+      "name": "source",
+      "role": "other",
+      "type": {
+        "type": "either",
+        "left": "string",
+        "right": {
+          "type": "list",
+          "component": "string"
+        }
+      },
+      "default_optional": true
+    },
+    {
+      "name": "note",
+      "type": {
+        "type": "int",
+        "min": 0,
+        "max": 24
+      },
+      "default_optional": true
+    },
+    {
+      "name": "dimension",
+      "type": {
+        "type": "either",
+        "left": "string",
+        "right": {
+          "type": "list",
+          "component": "string"
+        }
+      },
+      "default_optional": true,
+      "excluded": true
+    },
+    {
+      "name": "biome",
+      "type": {
+        "type": "either",
+        "left": "string",
+        "right": {
+          "type": "list",
+          "component": "string"
+        }
+      },
+      "default_optional": true,
+      "excluded": true
+    },
+    {
+      "name": "min_y",
+      "type": "int",
+      "default_optional": true,
+      "excluded": true
+    },
+    {
+      "name": "max_y",
+      "type": "int",
+      "default_optional": true,
+      "excluded": true
+    },
+    {
+      "name": "weather",
+      "type": {
+        "type": "either",
+        "left": "string",
+        "right": {
+          "type": "list",
+          "component": "string"
+        }
+      },
+      "default_optional": true,
+      "excluded": true
+    }
+  ],
+  "constructors": [
+    {
+      "keys": [
+        "block"
+      ]
+    }
+  ]
+}

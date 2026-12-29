@@ -1,0 +1,13 @@
+{
+  "type": "creative_crafting:anvil_pressing",
+  "ingredients": [
+    {
+      "item": "minecraft:wheat"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:hay_block"
+    }
+  ]
+}

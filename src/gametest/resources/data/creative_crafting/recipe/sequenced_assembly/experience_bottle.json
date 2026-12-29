@@ -1,0 +1,49 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "minecraft:glass_bottle"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "minecraft:experience_bottle"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "creative_crafting:item_resonance",
+      "source": "minecraft:bell",
+      "ingredients": [
+        {
+          "item": "creative_crafting:incomplete_item"
+        }
+      ],
+      "results": [
+        {
+          "id": "creative_crafting:incomplete_item"
+        }
+      ]
+    },
+    {
+      "type": "creative_crafting:item_resonance",
+      "source": "minecraft:note_block",
+      "note": 12,
+      "ingredients": [
+        {
+          "item": "creative_crafting:incomplete_item"
+        },
+        {
+          "item": "minecraft:echo_shard"
+        }
+      ],
+      "results": [
+        {
+          "id": "creative_crafting:incomplete_item"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "creative_crafting:incomplete_item"
+  }
+}

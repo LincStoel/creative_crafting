@@ -1,0 +1,5 @@
+{
+  "type": "creative_crafting:entity_lightning",
+  "entity": "minecraft:pig",
+  "result_entity": "minecraft:cow"
+}

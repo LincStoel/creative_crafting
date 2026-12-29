@@ -1,0 +1,11 @@
+{
+  "type": "creative_crafting:block_resonance",
+  "block": "minecraft:bricks",
+  "results": [
+    {
+      "id": "minecraft:brick",
+      "count": 4
+    }
+  ],
+  "note": 7
+}

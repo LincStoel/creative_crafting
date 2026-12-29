@@ -1,0 +1,14 @@
+{
+  "type": "creative_crafting:lunar_transformation",
+  "phase": "full_moon",
+  "ingredients": [
+    {
+      "item": "minecraft:prismarine"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:sea_lantern"
+    }
+  ]
+}

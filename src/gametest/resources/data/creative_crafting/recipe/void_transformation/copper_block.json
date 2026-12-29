@@ -1,0 +1,13 @@
+{
+  "type": "creative_crafting:void_transformation",
+  "ingredients": [{ "item": "minecraft:copper_block" }],
+  "results": [
+    { "id": "minecraft:copper_ingot", "count": 4 },
+    { "id": "minecraft:emerald", "chance": 0.5 },
+    { "id": "minecraft:diamond", "chance": 0.25 },
+    { "id": "minecraft:ender_pearl" },
+    { "id": "minecraft:chorus_fruit" },
+    { "id": "minecraft:obsidian" },
+    { "id": "minecraft:end_rod" }
+  ]
+}

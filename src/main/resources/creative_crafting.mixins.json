@@ -4,7 +4,22 @@
   "package": "com.lincstoel.creativecrafting.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "BeltInventoryMixin"
+    "AbstractBellBlockMixin",
+    "AirCurrentMixin",
+    "BellBlockMixin",
+    "BeltInventoryMixin",
+    "EjectorBlockEntityMixin",
+    "EntityAccessor",
+    "ExplosionMixin",
+    "FallingBlockEntityMixin",
+    "FanProcessingMixin",
+    "ItemEntityMixin",
+    "ItemStackMixin",
+    "LightningBoltMixin",
+    "LivingEntityAccessor",
+    "MobAccessor",
+    "ServerLevelMixin",
+    "WhistleBlockEntityMixin"
   ],
   "client": [],
   "injectors": {

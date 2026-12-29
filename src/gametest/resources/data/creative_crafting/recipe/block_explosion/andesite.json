@@ -1,0 +1,5 @@
+{
+  "type": "creative_crafting:block_explosion",
+  "block": "minecraft:cobblestone",
+  "result_block": "minecraft:andesite"
+}

@@ -1,0 +1,31 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "minecraft:egg"
+  },
+  "loops": 2,
+  "results": [
+    {
+      "id": "minecraft:slime_ball"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "creative_crafting:spraying",
+      "fluid": "create:honey",
+      "ingredients": [
+        {
+          "item": "creative_crafting:incomplete_item"
+        }
+      ],
+      "results": [
+        {
+          "id": "creative_crafting:incomplete_item"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "creative_crafting:incomplete_item"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "creative_crafting:item_resonance",
+  "ingredients": [
+    {
+      "item": "minecraft:calcite"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:amethyst_block"
+    }
+  ],
+  "source": "create:steam_whistle",
+  "note": 24
+}
