@@ -1,0 +1,8 @@
+{
+  "type": "creative_crafting:solar_transformation",
+  "ingredients": [{ "item": "minecraft:kelp" }],
+  "results": [{ "id": "minecraft:dried_kelp" }],
+  "processing_time": 2400,
+  "min_time": 4000,
+  "max_time": 8000
+}

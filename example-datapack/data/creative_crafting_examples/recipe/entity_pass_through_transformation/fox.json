@@ -1,0 +1,6 @@
+{
+  "type": "creative_crafting:entity_pass_through_transformation",
+  "entity": "minecraft:rabbit",
+  "result_entity": "minecraft:fox",
+  "block": "minecraft:sweet_berry_bush"
+}

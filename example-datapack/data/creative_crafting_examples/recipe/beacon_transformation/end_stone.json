@@ -1,0 +1,6 @@
+{
+  "type": "creative_crafting:beacon_transformation",
+  "ingredients": [{ "item": "minecraft:cobblestone" }],
+  "results": [{ "id": "minecraft:end_stone" }],
+  "levitate": false
+}

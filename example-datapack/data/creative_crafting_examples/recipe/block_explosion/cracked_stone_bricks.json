@@ -1,0 +1,5 @@
+{
+  "type": "creative_crafting:block_explosion",
+  "block": ["minecraft:stone_bricks", "minecraft:mossy_stone_bricks"],
+  "result_block": "minecraft:cracked_stone_bricks"
+}

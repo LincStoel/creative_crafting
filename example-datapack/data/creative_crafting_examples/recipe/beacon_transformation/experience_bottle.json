@@ -1,0 +1,5 @@
+{
+  "type": "creative_crafting:beacon_transformation",
+  "ingredients": [{ "item": "minecraft:glass_bottle" }],
+  "results": [{ "id": "minecraft:experience_bottle" }]
+}

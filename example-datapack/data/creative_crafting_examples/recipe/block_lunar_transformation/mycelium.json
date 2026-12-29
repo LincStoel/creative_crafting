@@ -1,0 +1,7 @@
+{
+  "type": "creative_crafting:block_lunar_transformation",
+  "block": "minecraft:moss_block",
+  "result_block": "minecraft:mycelium",
+  "phase": "new_moon",
+  "processing_time": 2400
+}

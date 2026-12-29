@@ -1,0 +1,6 @@
+{
+  "type": "creative_crafting:pass_through_transformation",
+  "block": "#minecraft:small_flowers",
+  "ingredients": [{ "item": "minecraft:glass_bottle" }],
+  "results": [{ "id": "minecraft:honey_bottle" }]
+}

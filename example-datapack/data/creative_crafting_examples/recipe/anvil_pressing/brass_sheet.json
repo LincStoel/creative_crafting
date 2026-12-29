@@ -1,0 +1,6 @@
+{
+  "type": "creative_crafting:anvil_pressing",
+  "ingredients": [{ "tag": "c:ingots/brass" }],
+  "results": [{ "id": "create:brass_sheet" }],
+  "height": 5
+}

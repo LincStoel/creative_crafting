@@ -1,0 +1,5 @@
+{
+  "type": "creative_crafting:entity_lightning",
+  "entity": "minecraft:squid",
+  "result_entity": "minecraft:glow_squid"
+}

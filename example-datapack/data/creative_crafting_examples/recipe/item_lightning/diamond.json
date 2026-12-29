@@ -1,0 +1,8 @@
+{
+  "type": "creative_crafting:item_lightning",
+  "ingredients": [{ "item": "minecraft:coal_block" }],
+  "results": [{ "id": "minecraft:diamond" }],
+  "biome": "#minecraft:is_mountain",
+  "min_y": 100,
+  "weather": "thunder"
+}

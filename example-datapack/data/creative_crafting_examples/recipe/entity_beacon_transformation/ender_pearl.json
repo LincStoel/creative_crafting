@@ -1,0 +1,8 @@
+{
+  "type": "creative_crafting:entity_beacon_transformation",
+  "entity": "minecraft:enderman",
+  "results": [
+    { "id": "minecraft:ender_pearl", "count": 2 },
+    { "id": "minecraft:ender_eye", "chance": 0.25 }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "creative_crafting:lunar_transformation",
+  "phase": ["waning_crescent", "new_moon", "waxing_crescent"],
+  "ingredients": [{ "item": "minecraft:glass" }],
+  "results": [{ "id": "minecraft:tinted_glass" }],
+  "levitate": false
+}

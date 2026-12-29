@@ -1,0 +1,5 @@
+{
+  "type": "creative_crafting:block_lightning",
+  "block": "minecraft:mud",
+  "result_block": "minecraft:clay"
+}

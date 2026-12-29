@@ -1,0 +1,6 @@
+{
+  "type": "creative_crafting:spraying",
+  "fluid": "create:honey",
+  "ingredients": [{ "item": "minecraft:apple" }],
+  "results": [{ "id": "create:honeyed_apple" }]
+}

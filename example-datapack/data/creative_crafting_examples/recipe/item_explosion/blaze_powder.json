@@ -1,0 +1,5 @@
+{
+  "type": "creative_crafting:item_explosion",
+  "ingredients": [{ "item": "minecraft:blaze_rod" }],
+  "results": [{ "id": "minecraft:blaze_powder", "count": 4 }]
+}

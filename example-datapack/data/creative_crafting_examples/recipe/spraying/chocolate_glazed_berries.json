@@ -1,0 +1,6 @@
+{
+  "type": "creative_crafting:spraying",
+  "fluid": "create:chocolate",
+  "ingredients": [{ "item": "minecraft:sweet_berries" }],
+  "results": [{ "id": "create:chocolate_glazed_berries" }]
+}

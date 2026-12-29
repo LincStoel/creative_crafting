@@ -1,0 +1,8 @@
+{
+  "type": "creative_crafting:solar_transformation",
+  "ingredients": [{ "item": "minecraft:clay_ball" }],
+  "results": [{ "id": "minecraft:brick" }],
+  "processing_time": 600,
+  "levitate": false,
+  "biome": ["minecraft:desert", "minecraft:badlands"]
+}

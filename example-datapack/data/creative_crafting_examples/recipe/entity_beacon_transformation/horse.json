@@ -1,0 +1,5 @@
+{
+  "type": "creative_crafting:entity_beacon_transformation",
+  "entity": ["minecraft:skeleton_horse", "minecraft:zombie_horse"],
+  "result_entity": "minecraft:horse"
+}

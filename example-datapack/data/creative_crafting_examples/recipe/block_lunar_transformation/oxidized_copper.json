@@ -1,0 +1,6 @@
+{
+  "type": "creative_crafting:block_lunar_transformation",
+  "block": "minecraft:copper_block",
+  "result_block": "minecraft:oxidized_copper",
+  "phase": ["full_moon", "new_moon"]
+}

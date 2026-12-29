@@ -1,0 +1,6 @@
+{
+  "type": "creative_crafting:dripstone_transformation",
+  "fluid": "minecraft:water",
+  "ingredients": [{ "item": "minecraft:cobblestone" }],
+  "results": [{ "id": "minecraft:mossy_cobblestone" }]
+}

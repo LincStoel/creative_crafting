@@ -1,0 +1,6 @@
+{
+  "type": "creative_crafting:entity_explosion",
+  "entity": "minecraft:skeleton",
+  "result_entity": "minecraft:wither_skeleton",
+  "source": "minecraft:wither_skull"
+}

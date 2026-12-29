@@ -1,0 +1,5 @@
+{
+  "type": "creative_crafting:sandblasting",
+  "ingredients": [{ "item": "minecraft:rotten_flesh" }],
+  "results": [{ "id": "minecraft:leather", "chance": 0.5 }]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "creative_crafting:item_resonance",
+  "ingredients": [{ "item": "minecraft:amethyst_shard" }],
+  "results": [{ "id": "minecraft:echo_shard" }],
+  "source": "minecraft:note_block",
+  "note": 12
+}

@@ -1,0 +1,8 @@
+{
+  "type": "creative_crafting:void_transformation",
+  "ingredients": [{ "item": "minecraft:iron_block" }],
+  "results": [
+    { "id": "minecraft:netherite_scrap" },
+    { "id": "minecraft:obsidian", "count": 2, "chance": 0.5 }
+  ]
+}

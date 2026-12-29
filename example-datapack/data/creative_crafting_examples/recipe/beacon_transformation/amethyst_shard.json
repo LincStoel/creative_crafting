@@ -1,0 +1,5 @@
+{
+  "type": "creative_crafting:beacon_transformation",
+  "ingredients": [{ "tag": "c:gems/quartz" }],
+  "results": [{ "id": "minecraft:amethyst_shard" }]
+}

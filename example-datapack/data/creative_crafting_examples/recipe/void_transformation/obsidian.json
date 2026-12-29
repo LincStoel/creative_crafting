@@ -1,0 +1,6 @@
+{
+  "type": "creative_crafting:void_transformation",
+  "ingredients": [{ "item": "minecraft:deepslate" }],
+  "results": [{ "id": "minecraft:obsidian" }],
+  "dimension": ["minecraft:overworld", "minecraft:the_end"]
+}

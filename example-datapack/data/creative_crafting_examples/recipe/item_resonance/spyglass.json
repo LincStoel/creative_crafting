@@ -1,0 +1,10 @@
+{
+  "type": "creative_crafting:item_resonance",
+  "ingredients": [
+    { "item": "minecraft:copper_ingot" },
+    { "item": "minecraft:copper_ingot" },
+    { "item": "minecraft:amethyst_shard" }
+  ],
+  "results": [{ "id": "minecraft:spyglass" }],
+  "source": ["minecraft:bell", "create:peculiar_bell"]
+}

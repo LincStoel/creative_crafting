@@ -1,0 +1,13 @@
+{
+  "type": "creative_crafting:item_explosion",
+  "ingredients": [
+    { "item": "minecraft:coal_block" },
+    { "item": "minecraft:coal_block" },
+    { "item": "minecraft:gunpowder" }
+  ],
+  "results": [
+    { "id": "minecraft:diamond" },
+    { "id": "minecraft:charcoal", "count": 2, "chance": 0.5 }
+  ],
+  "source": ["minecraft:creeper", "minecraft:ghast"]
+}

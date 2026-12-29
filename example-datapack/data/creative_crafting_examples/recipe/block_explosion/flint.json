@@ -1,0 +1,6 @@
+{
+  "type": "creative_crafting:block_explosion",
+  "block": "minecraft:cobblestone",
+  "results": [{ "id": "minecraft:flint", "count": 3 }],
+  "source": "minecraft:tnt"
+}

@@ -1,0 +1,9 @@
+{
+  "type": "creative_crafting:item_lightning",
+  "ingredients": [
+    { "item": "minecraft:copper_ingot" },
+    { "item": "minecraft:copper_ingot" },
+    { "item": "minecraft:redstone" }
+  ],
+  "results": [{ "id": "create:electron_tube" }]
+}

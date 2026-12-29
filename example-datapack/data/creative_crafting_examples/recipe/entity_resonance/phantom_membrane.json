@@ -1,0 +1,6 @@
+{
+  "type": "creative_crafting:entity_resonance",
+  "entity": "minecraft:phantom",
+  "results": [{ "id": "minecraft:phantom_membrane", "count": 2 }],
+  "source": "create:steam_whistle"
+}

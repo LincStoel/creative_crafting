@@ -1,0 +1,5 @@
+{
+  "type": "creative_crafting:entity_beacon_transformation",
+  "entity": "minecraft:vex",
+  "result_entity": "minecraft:allay"
+}

@@ -1,0 +1,6 @@
+{
+  "type": "creative_crafting:void_transformation",
+  "ingredients": [{ "item": "minecraft:glass_bottle" }],
+  "results": [{ "id": "minecraft:dragon_breath" }],
+  "dimension": "minecraft:the_end"
+}

@@ -1,0 +1,7 @@
+{
+  "type": "creative_crafting:lunar_transformation",
+  "phase": "full_moon",
+  "ingredients": [{ "tag": "c:gems/quartz" }],
+  "results": [{ "id": "minecraft:amethyst_shard" }],
+  "processing_time": 2400
+}

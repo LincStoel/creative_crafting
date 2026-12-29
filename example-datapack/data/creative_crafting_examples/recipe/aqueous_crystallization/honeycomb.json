@@ -1,0 +1,11 @@
+{
+  "type": "creative_crafting:aqueous_crystallization",
+  "fluid": "create:honey",
+  "ingredients": [
+    { "item": "minecraft:sugar" },
+    { "item": "minecraft:sugar" },
+    { "item": "minecraft:sugar" }
+  ],
+  "results": [{ "id": "minecraft:honeycomb", "count": 2 }],
+  "processing_time": 600
+}

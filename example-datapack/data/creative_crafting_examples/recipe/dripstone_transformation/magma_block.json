@@ -1,0 +1,7 @@
+{
+  "type": "creative_crafting:dripstone_transformation",
+  "fluid": "minecraft:lava",
+  "ingredients": [{ "item": "minecraft:netherrack" }],
+  "results": [{ "id": "minecraft:magma_block" }],
+  "processing_time": 1200
+}

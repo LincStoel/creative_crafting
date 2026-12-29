@@ -1,0 +1,7 @@
+{
+  "type": "creative_crafting:block_resonance",
+  "block": "minecraft:glass",
+  "results": [{ "id": "minecraft:glass_pane", "count": 2 }],
+  "source": "minecraft:note_block",
+  "note": 24
+}

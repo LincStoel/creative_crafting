@@ -1,0 +1,6 @@
+{
+  "type": "creative_crafting:entity_pass_through_transformation",
+  "entity": "minecraft:pig",
+  "result_entity": "minecraft:hoglin",
+  "block": "minecraft:nether_portal"
+}

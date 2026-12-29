@@ -1,0 +1,5 @@
+{
+  "type": "creative_crafting:entity_lightning",
+  "entity": "minecraft:horse",
+  "result_entity": "minecraft:skeleton_horse"
+}

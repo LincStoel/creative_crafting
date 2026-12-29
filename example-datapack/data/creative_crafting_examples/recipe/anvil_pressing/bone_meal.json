@@ -1,0 +1,8 @@
+{
+  "type": "creative_crafting:anvil_pressing",
+  "ingredients": [{ "item": "minecraft:bone" }],
+  "results": [
+    { "id": "minecraft:bone_meal", "count": 4 },
+    { "id": "minecraft:bone_meal", "count": 2, "chance": 0.5 }
+  ]
+}

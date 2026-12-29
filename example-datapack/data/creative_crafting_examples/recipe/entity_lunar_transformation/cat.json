@@ -1,0 +1,6 @@
+{
+  "type": "creative_crafting:entity_lunar_transformation",
+  "entity": "minecraft:ocelot",
+  "result_entity": "minecraft:cat",
+  "phase": "full_moon"
+}

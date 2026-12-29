@@ -1,0 +1,9 @@
+{
+  "type": "creative_crafting:spraying",
+  "fluid": "create:honey",
+  "ingredients": [{ "item": "minecraft:string" }],
+  "results": [
+    { "id": "minecraft:candle" },
+    { "id": "minecraft:honeycomb", "chance": 0.25 }
+  ]
+}

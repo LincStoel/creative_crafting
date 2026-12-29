@@ -1,0 +1,11 @@
+{
+  "type": "creative_crafting:aqueous_crystallization",
+  "fluid": "minecraft:lava",
+  "ingredients": [
+    { "item": "minecraft:ancient_debris" },
+    { "item": "minecraft:ancient_debris" },
+    { "item": "minecraft:ancient_debris" }
+  ],
+  "results": [{ "id": "minecraft:netherite_ingot" }],
+  "processing_time": 2400
+}

@@ -1,0 +1,9 @@
+{
+  "type": "creative_crafting:block_explosion",
+  "block": "#minecraft:logs_that_burn",
+  "results": [
+    { "id": "minecraft:charcoal", "count": 2 },
+    { "id": "minecraft:charcoal", "chance": 0.5 }
+  ],
+  "source": "minecraft:creeper"
+}

@@ -1,0 +1,7 @@
+{
+  "type": "creative_crafting:dripstone_transformation",
+  "fluid": ["minecraft:water", "minecraft:lava"],
+  "ingredients": [{ "item": "minecraft:stone" }],
+  "results": [{ "id": "minecraft:dripstone_block" }],
+  "processing_time": 4800
+}

@@ -1,0 +1,8 @@
+{
+  "type": "creative_crafting:entity_lightning",
+  "entity": "minecraft:chicken",
+  "results": [
+    { "id": "minecraft:cooked_chicken" },
+    { "id": "minecraft:feather", "count": 2, "chance": 0.5 }
+  ]
+}

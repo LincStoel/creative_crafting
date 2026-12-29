@@ -1,0 +1,7 @@
+{
+  "type": "creative_crafting:pass_through_transformation",
+  "block": "minecraft:cobweb",
+  "ingredients": [{ "tag": "minecraft:wool" }],
+  "results": [{ "id": "minecraft:string", "count": 4 }],
+  "levitate": false
+}

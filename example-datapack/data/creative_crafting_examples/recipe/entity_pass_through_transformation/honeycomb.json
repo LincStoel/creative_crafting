@@ -1,0 +1,9 @@
+{
+  "type": "creative_crafting:entity_pass_through_transformation",
+  "entity": "minecraft:bee",
+  "results": [
+    { "id": "minecraft:honeycomb", "count": 2 },
+    { "id": "minecraft:string" }
+  ],
+  "block": "minecraft:cobweb"
+}

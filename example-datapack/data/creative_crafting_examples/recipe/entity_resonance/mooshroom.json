@@ -1,0 +1,6 @@
+{
+  "type": "creative_crafting:entity_resonance",
+  "entity": "minecraft:cow",
+  "result_entity": "minecraft:mooshroom",
+  "source": ["minecraft:bell", "create:peculiar_bell"]
+}

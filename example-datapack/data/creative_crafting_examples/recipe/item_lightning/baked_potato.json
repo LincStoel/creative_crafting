@@ -1,0 +1,8 @@
+{
+  "type": "creative_crafting:item_lightning",
+  "ingredients": [{ "item": "minecraft:potato" }],
+  "results": [
+    { "id": "minecraft:baked_potato" },
+    { "id": "minecraft:poisonous_potato", "chance": 0.1 }
+  ]
+}

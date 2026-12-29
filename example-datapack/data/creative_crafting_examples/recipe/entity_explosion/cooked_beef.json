@@ -1,0 +1,8 @@
+{
+  "type": "creative_crafting:entity_explosion",
+  "entity": "minecraft:cow",
+  "results": [
+    { "id": "minecraft:cooked_beef", "count": 3 },
+    { "id": "minecraft:leather", "chance": 0.5 }
+  ]
+}

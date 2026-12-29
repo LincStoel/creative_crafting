@@ -1,0 +1,7 @@
+{
+  "type": "creative_crafting:entity_resonance",
+  "entity": "minecraft:silverfish",
+  "result_entity": "minecraft:endermite",
+  "source": "minecraft:note_block",
+  "note": 6
+}

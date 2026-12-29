@@ -1,0 +1,6 @@
+{
+  "type": "creative_crafting:block_resonance",
+  "block": "minecraft:infested_stone_bricks",
+  "result_block": "minecraft:stone_bricks",
+  "source": "minecraft:bell"
+}

@@ -1,0 +1,6 @@
+{
+  "type": "creative_crafting:entity_lunar_transformation",
+  "entity": "minecraft:bat",
+  "results": [{ "id": "minecraft:phantom_membrane", "chance": 0.5 }],
+  "phase": ["first_quarter", "third_quarter"]
+}

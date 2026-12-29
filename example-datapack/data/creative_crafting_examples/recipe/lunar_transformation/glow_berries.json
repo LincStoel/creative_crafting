@@ -1,0 +1,7 @@
+{
+  "type": "creative_crafting:lunar_transformation",
+  "phase": ["waxing_gibbous", "full_moon", "waning_gibbous"],
+  "ingredients": [{ "item": "minecraft:sweet_berries" }],
+  "results": [{ "id": "minecraft:glow_berries" }],
+  "biome": "#minecraft:is_forest"
+}
